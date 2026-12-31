@@ -23,8 +23,10 @@ visitors now land here directly after the `kuki.site` stream gate forwards them 
 5. The chosen server plays in a 16:9 iframe; the channel buttons switch servers and the status text shows
    `Loaded <server>`.
 
-No ads, no popups, no analytics, no redirects. The page only talks to `reedstreams.pk` / `reedstreams.st`
-(match + stream lookup) and whatever embed host the selected server uses inside the iframe.
+The only third-party code is the Adcash pop-under ad script at the end of `index.html` (`//acscdn.com/script/aclib.js`,
+zone `12576358`). No other ads, no analytics, no redirects. Apart from that the page only talks to
+`reedstreams.pk` / `reedstreams.st` (match + stream lookup) and whatever embed host the selected server uses inside
+the iframe.
 
 ## Files
 
