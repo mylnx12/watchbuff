@@ -1,5 +1,53 @@
-<html>
-  <head>
-    <title>Hello World!</title>
-  </head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Watch Live | Methstreams</title>
+<meta name="description" content="Watch live sports streams on Methstreams.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0e1621">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="stream.css?v=1">
+</head>
+<body>
+
+<header class="wt-toolbar">
+  <div class="wt-toolbar-inner">
+    <span class="wt-brand">Methstreams<span class="wt-brand-dot" aria-hidden="true"></span></span>
+    <span class="wt-tag">Watch</span>
+  </div>
+</header>
+
+<main class="wt-main">
+  <section class="wt-card" aria-live="polite">
+    <div class="wt-head">
+      <h1 id="matchTitle">Loading match&hellip;</h1>
+      <p id="matchStatus" class="wt-status-line"></p>
+    </div>
+
+    <div id="playerWrap" class="wt-player-wrap">
+      <div id="playerPlaceholder" class="wt-placeholder">Loading stream&hellip;</div>
+      <iframe id="playerFrame" title="Stream player" allowfullscreen referrerpolicy="no-referrer-when-downgrade" allow="autoplay; fullscreen; encrypted-media; picture-in-picture"></iframe>
+    </div>
+
+    <div class="wt-bar">
+      <div id="channelsList" class="wt-channels" role="group" aria-label="Stream servers"></div>
+      <p id="streamStatus" class="wt-stream-status" role="status"></p>
+    </div>
+  </section>
+
+  <noscript>
+    <p class="wt-noscript">This page needs JavaScript to load the match and its stream servers.</p>
+  </noscript>
+</main>
+
+<footer class="wt-footer">
+  <p>&copy; 2026 Methstreams. All rights reserved.</p>
+</footer>
+
+<script src="stream.js?v=1"></script>
+</body>
 </html>
