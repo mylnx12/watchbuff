@@ -1,5 +1,5 @@
 /*
- * Methstreams - simple watch page.
+ * LiveSports - simple watch page.
  *
  * Reads ?id=<match id> from the URL, looks the match up in the ReedStreams
  * schedule feed (primary origin, then fallback), shows its title and live
@@ -366,7 +366,7 @@
         match = found;
         var title = text(String(match.title || "")) || "Match";
         if (titleEl) titleEl.textContent = title;
-        document.title = title + " | Methstreams";
+        document.title = title + " | LiveSports";
 
         updateStatus();
         window.setInterval(updateStatus, 1000);
