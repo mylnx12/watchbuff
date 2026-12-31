@@ -1,6 +1,6 @@
 # watchbuff — simple watch page
 
-Static watch page for **Methstreams / BuffStreams** streams, hosted on GitHub Pages at
+Static **LiveSports** watch page (branded "LiveSports", dark teal theme), hosted on GitHub Pages at
 **https://mylnx12.github.io/watchbuff/**.
 
 It replaces the old external redirect (`raaj648.github.io/streampage2sportsurge` → `isportsurge.shop`):
